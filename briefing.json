@@ -1,6 +1,6 @@
 {
   "2026-12-02": {
-    "fetched_at": "2026-12-03T02:54:54+09:00",
+    "fetched_at": "2026-12-03T07:31:29+09:00",
     "sources": [
       {
         "type": "telegram",
@@ -398,13 +398,6 @@
         "category": "매크로/크립토",
         "channel_url": "https://t.me/SpartanResearch",
         "posts": [
-          {
-            "date": "2026-12-01",
-            "time": "16:39",
-            "text": "상방 가능성을 더 높게 보고 있는데 종가까지 잘 보려고 함",
-            "links": [],
-            "post_url": "https://t.me/SpartanResearch/5765"
-          },
           {
             "date": "2026-12-01",
             "time": "17:50",
