@@ -1,6 +1,6 @@
 {
   "2026-12-22": {
-    "fetched_at": "2026-12-22T12:35:37+09:00",
+    "fetched_at": "2026-12-22T16:24:49+09:00",
     "sources": [
       {
         "type": "telegram",
@@ -9,23 +9,6 @@
         "category": "증권사 리포트",
         "channel_url": "https://t.me/bumgore",
         "posts": [
-          {
-            "date": "2026-12-20",
-            "time": "11:13",
-            "text": "Rates Spark    \"고점에서 마무리\"\n\nING\n\n연말 중앙은행 총정리: Fed·ECB 25bp 인상, BOE 동결 — 셋 다 매파 기조 그대로 2027년 진입. 인플레 수준에 대한 불편함은 앞으로 몇 달 더 지속될 전망.\n\n🔑 2/5년 역전 — 사이클 종료의 신호\n\n미국 2/5년 구간이 최근 며칠 잠시 역전. 5년물이 2년물 아래로 가면 통상 금리인상 사이클 종료를 선반영한다는 의미 — 2년물엔 2-3회 추가 인상이, 5년물의 강세엔 그 이후의 인하가 담겨 있음. ING는 2027→2028년 전환기엔 Fed가 인하로 돌아서 있을 것으로 판단.\n\n📉 10년물 하락의 성격 — 성장 불안 아니다\n\n10월 고점 이후 10년물 하락은 대부분 기대인플레이션 하락分. 주식 하락도 성장 우려보다는 AI 밸류에이션 재평가로 해석. 미국은 2027년까지 2-3% 성장 경제(중간값 부근) — 고소득층 소비 + 테크 투자가 주도하는 성장이라 수입 증가·인플레 압력이 상단을 제한할 뿐, 침체 요인은 아님.\n\n📈 2027년 커브 전망: 1Q 10년물 5-5.25% 레인지\n\n커브는 2027년 내내 스티프닝 — 초반엔 인플레 상방 고착으로 뒤쪽(장기물)에서, 2Q27 인플레 완화 이후엔 앞쪽(단기물)에서. 연말까지 Fed 인하 여지 확보.\n\n⚠️ BEI가 너무 낮다 — \"롱은 아직\"\n\n10년 BEI 2.1%, 1-2년 1.5-2% — 지나치게 낮아 업사이드만 남은 수준. 연말로 가며 채권에 신중해야 할 또 하나의 이유. \"매수에 나설 때가 온다. 다만 아직은 아니다.\"",
-            "links": [],
-            "post_url": "https://t.me/bumgore/55458"
-          },
-          {
-            "date": "2026-12-20",
-            "time": "21:35",
-            "text": "https://alansass.com/graph/?utm_source=x&utm_medium=paid&utm_campaign=xads-test1-alansass&utm_content=graph-light-1x1-v2&twclid=237x76hvdhi1a4p5o0q4eo1y91",
-            "links": [
-              "https://alansass.com/graph/?utm_source=x&amp;utm_medium=paid&amp;utm_campaign=xads-test1-alansass&amp;utm_content=graph-light-1x1-v2&amp;twclid=237x76hvdhi1a4p5o0q4eo1y91",
-              "https://alansass.com/graph?twclid=237x76hvdhi1a4p5o0q4eo1y91"
-            ],
-            "post_url": "https://t.me/bumgore/55459"
-          },
           {
             "date": "2026-12-21",
             "time": "08:05",
@@ -77,13 +60,6 @@
         "category": "매크로/트레이딩",
         "channel_url": "https://t.me/survival_DoPB",
         "posts": [
-          {
-            "date": "2026-12-16",
-            "time": "21:30",
-            "text": "윌리엄 블레어가 선정한 데이터센터 양자내성 보안 분야의 주요 수혜 기업\n\n1. 아리스타 네트웍스\n2. 시스코\n3. F5\n4. 램버스\n5. 래티스 세미컨덕터",
-            "links": [],
-            "post_url": "https://t.me/survival_DoPB/13985"
-          },
           {
             "date": "2026-12-16",
             "time": "21:31",
@@ -221,6 +197,13 @@
               "https://businessinsider.com/anthropic-claude-mythos-5-lies-red-team-test-save-memory-2026-12"
             ],
             "post_url": "https://t.me/survival_DoPB/14004"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "14:42",
+            "text": "Altos가 AI 에이전트 제조사 Pickle의 7,300만 달러 규모 펀딩 라운드를 주도함",
+            "links": [],
+            "post_url": "https://t.me/survival_DoPB/14005"
           }
         ]
       },
@@ -231,133 +214,6 @@
         "category": "산업/기술 분석",
         "channel_url": "https://t.me/growthresearch",
         "posts": [
-          {
-            "date": "2026-12-21",
-            "time": "23:03",
-            "text": "💻 오픈AI·앤트로픽, 미출시 프런티어 AI 관련 수백만 달러 규모 거래 추진\n\nhttps://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models\n\n📌 핵심 내용\n오픈AI·앤트로픽, 공개 전 프런티어 AI 모델 접근권 판매 타진(악시오스, 취재원 인용)\n\n일부 협의는 1억 달러 이상(nine-figure) 거래까지 논의, 구조는 파트너·사용량별 맞춤형\n\n일부 기업은 이 제안을 강압적으로 인식\n\n📌 오픈AI 보이저(Voyager)\n소수 기업·연구 파트너에 신규 모델 GPT-Ada와 사내 개발 중인 초기 모델 접근권 제공\n\n파트너는 칩 설계·AI 인프라·엔지니어링 등 용도별로 심사\n\n일부는 오픈AI 연구진이 파트너 대신 내부에서 실험 수행\n\n이달 출시한 GPT-6.3 Astra는 일반 이용 가능한 최고 성능 모델이라는 입장\n\n📌 앤트로픽\n올해 미토스(Mythos) 출시 후 핵심 이용자에게 조기 접근권 제공(AI 기반 사이버 공격 대비 목적)\n\n지난 금요일 다음 오퍼스 모델에서 외부 이용자의 클로드 이용 핵심 LLM 사전학습 작업 차단 발표, 내부 모델은 계속 가능\n\n📌 업계 반응\n오픈AI 제안을 받은 취재원: 거절하면 경쟁사만 접근권을 사게 돼 위험하다는 뉘앙스\n\n다수 경영진: 프런티어 지능 접근권을 기업이 정하는 점 우려\n\n오픈AI: \"누구나 쓸 수 있는 AI에 대한 약속은 변하지 않았다\"\n\n엔비디아 공식 AI 계정, 젠슨 황 CEO의 개방 접근 주장 영상 게시 \"연구를 제한하는 것은 혼란스럽다\"\n\n💻반도체 소부장💻[그로쓰리서치]\nhttps://telegram.me/growth_semi",
-            "links": [
-              "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
-              "https://telegram.me/growth_semi",
-              "https://axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
-            ],
-            "post_url": "https://t.me/growthresearch/32266"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "23:11",
-            "text": "💻 메타(META), 내년 1월부터 직원 AI 사용량 상한 적용 예정\n\nhttps://techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs\n\n📌 핵심 내용\n메타, 2027년 1월부터 직원에게 월간 AI 토큰 할당량 도입(디인포메이션 보도)\n\n앤드루 보즈워스 CTO·페드로 카나우아티 엔지니어링 부사장이 사내에 공유한 메모 기반\n\n메타는 언론 문의에 코멘트 거부\n\n📌 적용 방식\n직군 5개로 구분: 엔지니어링, 제품·디자인, 하드웨어, 데이터·연구, 기타 일반 업무\n\n전월 개인 토큰 최대 50% 이월 가능\n\n📌 배경\n직원들은 그간 AI 활용을 권장받았고 자체 모델과 오픈AI·앤트로픽·구글 모델을 쓸 수 있었음(테크레이다)\n\n10월 메타가 클로드 이용 좌석을 절반으로 줄이고 메타코드 도입을 추진한 바 있음(테크레이다)\n\n💻반도체 소부장💻[그로쓰리서치]\nhttps://telegram.me/growth_semi",
-            "links": [
-              "https://techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs",
-              "https://telegram.me/growth_semi"
-            ],
-            "post_url": "https://t.me/growthresearch/32267"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "23:17",
-            "text": "🧬 암젠·수플레 테라퓨틱스, siRNA 의약품 개발 위한 포괄적 전략 협력 발표… 선급금 5억 달러\n\n💊 계약 내용\n암젠(AMGN)·수플레 테라퓨틱스, 여러 세포 유형·질환·타깃 대상 siRNA 신약 발굴·개발 다년 연구협력·라이선스 계약 체결\n\n기존 협력 관계 확대\n\n💊 금액\n선급금 5억 달러\n\n지분 투자 최소 1억 5천만 달러~최대 2억 달러 예정(일정 조건)\n\n마일스톤 최대 63억 5천만 달러\n\n총 계약 규모 최대 71억 달러(로열티 제외)\n\n상대방이 개발·상업화한 제품 순매출에 대한 로열티 상호 수취 가능\n\n💊 협력 범위\n심장·골격근 세포 제외, 여러 세포 유형별 세포 특이 수용체 발굴·검증\n\n리간드·siRNA 페이로드 최적화, 치료 접합체 생성\n\n각사가 타깃을 선택하고 결과 프로그램을 독립적으로 진행\n\n💊 수플레 REMEDY™\nsiRNA는 간 질환 치료를 바꿨으나 다른 조직·세포로의 전달이 과제\n\nREMEDY™(수용체 매개 전달) 엔진: 표적 세포에 맞는 수용체를 찾아 단일클론항체 등 리간드를 설계하고 siRNA를 해당 세포로 직접 전달\n\n암젠은 인간 유전학·항체 공학·바이오의약품 생산 역량 결합\n\n수플레 자체 파이프라인: FSHD(SFL-0821), 박출률 감소 심부전(SFL-0419) 등 심장·근육 프로그램\n\n💊 종결 조건\n하트-스콧-로디노(HSR) 반독점법 심사 통과 등 통상적 조건\n\n🧬바이오섹터 분석🧬[그로쓰리서치]\nhttps://t.me/growthbio",
-            "links": [
-              "https://t.me/growthbio"
-            ],
-            "post_url": "https://t.me/growthresearch/32268"
-          },
-          {
-            "date": "2026-12-22",
-            "time": "08:07",
-            "text": "✅ 내년 20조 해외 함정 시장 열린다…주춤했던 K해양방산, 반전 주목\n\nhttps://www.news1.kr/industry/general-industry/6394201\n\n📌 핵심 내용\n내년부터 중동·유럽·동남아·중남미에서 20조 원 안팎 함정 도입 사업 잇따라 추진 전망\n\n사우디 약 8조 원, 그리스 약 5조 7000억~7조 1000억 원, 필리핀 약 2조 원, 페루 최대 약 2조 원, 태국 약 6800억 원 합산 시 최대 약 20조 원\n\n올해 캐나다 잠수함 등 대형 수주전에서 고배를 마신 국내 조선사, 내년 반전 노림\n\n📌 사우디·그리스\n사우디: 해군 현대화 약 8조 원(6000톤급 호위함 5척 3조 원, 잠수함 4~6척 5조 원)\n\nHD현대중공업(329180): 호위함에 HDF-6000 제안, 아람코 등과 세운 IMI조선소 활용 현지 건조·기술 이전 / 한화오션(042660): 잠수함에 장보고-Ⅲ 배치-Ⅱ 제안\n\n그리스: 40억~50억 유로 규모 3000톤급 잠수함 4척, 내년 총선 이후 제안 절차 본격화 전망\n\n한화오션: 장보고-Ⅲ 배치-Ⅱ 제안, 현지 조선기업 오넥스와 전략적 협약 / HD현대중공업: 현지 스카라망가스 조선소와 업무협약\n\n📌 필리핀·태국·페루\n필리핀 약 2조 원 규모 잠수함 2척 첫 도입 추진, 태국 6800억 원 규모 호위함 사업 재추진(내년 9월까지 입찰·계약 계획)\n\n페루: HD현대중공업 첫 잠수함 수출 걸린 사업, 지난 17일(현지시간) 페루 국영 SIMA조선소와 1600톤급 잠수함 2척 공동 건조 의향서 유효기간 연장\n\n📌 국내·한미 협력\n한국형 핵잠 '장보고 N': 정부 내년 7월 경쟁입찰 추진, 내년 말까지 사업자 선정 목표, HD현대중공업·한화오션 재대결 예상\n\n지난 18일 한미 정상회담에서 조선 협력 재확인, 미국 군함 국내 건조는 현지 법령·예산 집행 규정 등 과제 남음\n\n📌 올해 부진 배경\nHD현대중공업 올해 함정 수주액 4억 달러, 연간 목표 30억 1600만 달러의 13.3%\n\n폴란드 오르카 사업: 올해 6월 스웨덴 사브와 A26 잠수함 3척 계약 / 캐나다 최대 60조 원 규모 CPSP: 7월 독일 TKMS 우선협상대상자 선정\n\n필리핀·페루 잠수함은 예산 확보 문제로 일정 지연, 태국 호위함은 현지 조달 규정 문제로 입찰 원점\n\n📌 업계 시각\n한승한 SK증권 연구원: \"대부분 2027~2028년 중 입찰 및 사업자 선정이 예상되는 사업들이기 때문에 내년 수주 모멘텀 확대를 전망\"\n\n업계 관계자: \"발주국별 안보 동맹과 재정 여건에 맞춘 현지 건조, 기술 이전 등 맞춤형 협력 전략이 내년 수주전의 성패를 가를 것\"\n\n✅ 독립리서치 그로쓰리서치\nhttps://t.me/growthresearch",
-            "links": [
-              "https://www.news1.kr/industry/general-industry/6394201",
-              "https://t.me/growthresearch",
-              "https://news1.kr/industry/general-industry/6394201"
-            ],
-            "post_url": "https://t.me/growthresearch/32270"
-          },
-          {
-            "date": "2026-12-22",
-            "time": "08:11",
-            "text": "💻 빅테크, 내년 AI 부채 1조 달러 더 늘 수 있다… 모건스탠리 \"내년 자금 조달 가장 활발\"\n\n📌 핵심 내용\n빅테크, 내년 AI 구축용 부채 추가 1조 달러 가능성\n\n모건스탠리(MS) 애널리스트: 내년은 신규 인프라 자금 조달이 \"가장 활발한 해\"\n\nAI 부채 확대를 둘러싼 투자자 우려 커지는 중\n\n📌 신용등급 낮은 기업의 채권\n오라클(ORCL), 코어위브(CRWV) 채권은 신용등급이 상대적으로 낮음\n\n강한 실적에도 두 회사 채권은 스트레스 가격(stressed prices)에서 거래 지속\n\n📌 해외 발행사\n최근 AI 부채 관련 소식에 오르는 곳은 유럽·일본 등 해외 기업\n\n세마포 리즈 호프먼: \"AI 버블이 터지거나 새기만 해도 최악의 파편 일부는 미국 밖에 떨어질 것\"\n\n💻반도체 소부장💻[그로쓰리서치]\nhttps://telegram.me/growth_semi",
-            "links": [
-              "https://telegram.me/growth_semi"
-            ],
-            "post_url": "https://t.me/growthresearch/32271"
-          },
-          {
-            "date": "2026-12-22",
-            "time": "08:31",
-            "text": "✅ [12/22 모닝쓰] \"반도체 쉬어가는 날\"\n\n간밤 미국 증시는 지수 자체는 나쁘지 않았는데요,\n반도체나 AI는 쉬어가는 날이었습니다.\n\n미 하원이 MATCH 법안을 통과시켰는데,\n국내 소부장에도 영향이 있을 수 있어 보입니다.\n\n국장 반도체도 최근에 반등한 만큼,\n오늘은 쉬어간다 생각해야 할지도 모르겠습니다.\n\n📌 매크로 이벤트\nS&P 500 나흘째 상승, SOX는 -0.7%\n\n美 하원, AI 칩·장비 수출통제 331대 0 통과\n\n美 10년물 5.02%로 5% 재돌파\n\nDDR5 현물가 두 달 -17%, 11월 고정가 하회\n\n📌 주요 기업 실적 및 이슈\n\n📍앤트로픽\n나스닥100 편입 첫날 -4.2%, 이용 제한 반발\n\n📍네비우스·코어위브\n투자의견 하향에 네오클라우드 ETF -5.5%\n\n📍아마존·비스트라\n원전 전력 1.9GW 20년 구매 계약\n\n📍애브비·바이킹\n中 비만약 후보 도입에 바이킹 -27.7%\n\n🔥 그로쓰리서치 | 장전 시황 「모닝쓰」 보러가기\nhttps://naver.me/GzdARnpi\n\n✅ 독립리서치 그로쓰리서치\nhttps://t.me/growthresearch",
-            "links": [
-              "https://naver.me/GzdARnpi",
-              "https://t.me/growthresearch"
-            ],
-            "post_url": "https://t.me/growthresearch/32272"
-          },
-          {
-            "date": "2026-12-22",
-            "time": "09:21",
-            "text": "🧬 SK바이오팜, 방사성의약품 임상 1상 본격화…‘SKL35501’ 첫 환자 투여\n\nhttps://www.yakup.com/news/index.html?mode=view&nid=336940\n\n💊 한국·미국에서 고형암 환자 약 100명 대상 임상 1상\n진행성 또는 전이성 고형암 환자 약 100명 대상 공개 임상\n\n한국과 미국의 다수 의료기관에서 진행\n\nSKL35501과 SKL35502의 안전성·내약성 평가\n\n💊 영상진단으로 표적 확인 후 치료제 투여\nSKL35502 SPECT 촬영으로 대장암·췌장암 등에서 과발현되는 NTSR1 확인\n\n발현이 확인된 적합 환자에게 SKL35501 투여\n\nSKL35501은 악티늄-225를 종양에 전달해 암세포 DNA 손상 유도\n\n💊 10월 5일 췌장암 치료 FDA 희귀의약품 지정 획득\n요건 충족 시 임상 비용 세액공제, 허가 신청 수수료 면제 가능\n\n품목허가 획득 후 요건 충족 시 미국 7년 독점권 부여 가능\n\n💊 NTSR1 발현과 치료 반응 간 연관성도 분석\n영상진단 결과, NTSR1 발현 수준, 종양 흡수와 치료 반응 비교\n\n향후 임상 개발에 필요한 기초 데이터 확보 계획\n\n🧬바이오섹터 분석🧬[그로쓰리서치]\nhttps://t.me/growthbio",
-            "links": [
-              "https://www.yakup.com/news/index.html?mode=view&amp;nid=336940",
-              "https://t.me/growthbio",
-              "https://yakup.com/news/index.html?mode=view&amp;nid=336940"
-            ],
-            "post_url": "https://t.me/growthresearch/32273"
-          },
-          {
-            "date": "2026-12-22",
-            "time": "09:36",
-            "text": "✅ ‘역대 최강’ 로켓 스타십, 1단 회수 성공…2단도 발사대가 품을까\n\nhttps://www.hani.co.kr/arti/science/technology/1293068.html\n\n스페이스X가 스타십 16차 시험비행에서 1단 회수에 성공하면서 우주 데이터센터가 점점 가시화되고 있습니다.\n\n우주 데이터센터는 위성을 대량으로 쏘아 올려야 하는데, 로켓을 재사용할수록 발사 비용이 내려가기 때문입니다.\n\n위성 전력원인 태양전지의 소재를 만드는 대주전자재료도 함께 주목할 만 합니다.\n\n📌 15차 2단 이어 16차 1단도 회수 성공\n1단 슈퍼헤비, 발사 6분 30초 만에 발사대 로봇팔로 회수\n\n지난달 15차에서 연료 부족으로 실패했던 1단 회수를 예비 연료를 늘려 해결\n\n2단은 15차에서 궤도 비행 후 회수 이미 성공, 1·2단 모두 회수 경험 확보\n\n📌 발사 비용 내려가며 우주 데이터센터 가시화\n스타십은 한 번에 100톤 운송 가능, 이번에도 3세대 스타링크 위성 24기 배치\n\nFCC, 지난달 우주 데이터센터 위성 최대 100만 기 조건부 일부 승인\n\n엔비디아도 스페이스X와 만든 우주용 AI 슈퍼컴퓨터 공개, 내년 궤도 투입\n\n📌 위성이 늘수록 대주전자재료 페이스트 수요 증가\n우주 데이터센터 위성은 태양광으로 전력을 얻어 위성마다 태양전지 필요\n\n스페이스X는 내년 1월 태양전지 양산 개시, 2030년 100GW 이상 생산능력 확보 목표\n\n대주전자재료는 태양전지 전극용 은·은구리 페이스트를 대량 양산하는 비중국 업체\n\n✅ 독립리서치 그로쓰리서치\nhttps://t.me/growthresearch",
-            "links": [
-              "https://www.hani.co.kr/arti/science/technology/1293068.html",
-              "https://t.me/growthresearch",
-              "https://hani.co.kr/arti/science/technology/1293068.html"
-            ],
-            "post_url": "https://t.me/growthresearch/32274"
-          },
-          {
-            "date": "2026-12-22",
-            "time": "09:54",
-            "text": "🎬 작년 10만 명이 찾은 AGF, 애니플러스는 왜 이 행사를 열까? | AGF 2026 현장\n\nhttps://www.youtube.com/watch?v=fRfboozS_nA\n\n국내 애니메이션·게임 축제 AGF가 지난해 10만 명 이상으로 성장했고, 올해 참가 기업도 106곳으로 역대 최대 규모를 기록했습니다.\n\n애니플러스는 콘텐츠 제작·OTT·굿즈·라이선싱을 아우르는 IP 밸류체인 기업으로 사업을 확장하고 있는데요.\n\nAGF 2026 현장에서 애니플러스 박현재 선임과 함께 서브컬처 시장의 성장과 향후 사업 전략을 살펴봤습니다.\n\n📌 관람객 3만→10만 명, 구매력을 갖춘 2030 팬덤의 성장\n\n📌 일본 분기 신작 50여 편 중 30편 이상 확보, 판권 경쟁력의 비결\n\n📌 불법 사이트 단속 이후 라프텔 유료 이용자 10% 이상 증가\n\n📌 국내 웹툰 IP 공동 제작부터 굿즈·가챠·식음료 라이선싱까지 사업 확대\n\n많은 시청 부탁드립니다!\n\n✅ 독립리서치 그로쓰리서치\nhttps://t.me/growthresearch",
-            "links": [
-              "https://www.youtube.com/watch?v=fRfboozS_nA&amp;amp;utm_source=chatgpt.com",
-              "https://t.me/growthresearch?utm_source=chatgpt.com",
-              "https://youtube.com/watch?v=fRfboozS_nA"
-            ],
-            "post_url": "https://t.me/growthresearch/32275"
-          },
-          {
-            "date": "2026-12-22",
-            "time": "09:56",
-            "text": "✅ [단독] 농심, 미국서 '냉동김밥' 판 키운다…매출 81억 회사에 150억 투자\n\nhttps://www.mk.co.kr/news/article/12240006\n\n📌 투자 내용\n농심, 올곧이 발행한 전환사채(CB) 150억원어치 인수\n\nCB: 정해진 기간 안에 주식으로 바꿀 수 있는 회사채\n\n주식 전환 여부는 아직 미정, 투자금 회수도 가능\n\n📌 투자 성격\n농심은 그동안 냉동김밥 관련 사업 경험 없음\n\n당장은 경영에 참여하지 않는 단순 투자 성격\n\n주식 전환 권리 확보로 장기적 냉동김밥 사업 진출 길 열어둠\n\n📌 올곧 현황\n경북 구미 소재 냉동김밥 업체, 자체 브랜드 '바바김밥'\n\n2023년 8월 트레이더조 출시, 틱톡 입소문으로 초도 물량 250t 한 달 내 완판\n\n미국·캐나다·유럽·호주 등에 유통망 보유\n\n지난해 매출 81억원 중 해외 49억원(60%)\n\n지난해 순손실 95억원, 연말 자본총계 -38억원(완전자본잠식)\n\n📌 농심 해외 사업\n10월 말 부산 녹산 수출전문공장 가동, 연간 라면 수출 공급 능력 7억개 → 12억개\n\n올해 상반기 해외 매출 비중 40.2% → 2030년까지 60% 이상 목표\n\n2030년 전체 매출 7조 3,000억원 목표\n\n✅ 독립리서치 그로쓰리서치\nhttps://t.me/growthresearch",
-            "links": [
-              "https://www.mk.co.kr/news/article/12240006",
-              "https://t.me/growthresearch",
-              "https://mk.co.kr/news/article/12240006"
-            ],
-            "post_url": "https://t.me/growthresearch/32276"
-          },
-          {
-            "date": "2026-12-22",
-            "time": "10:32",
-            "text": "✅ 플래티어, 피클·메타 '뮤즈'도 읽기 쉬운 쇼핑몰 만든다…AI용 '커머스 온톨로지' 1월 출시\n\nhttps://www.datatooza.com/article/202612221003472756afd33d0cda_80\n\n📌 핵심 내용\n플래티어(367000), 내년 1월 '표준 커머스 온톨로지' 출시 예정\n\n관리 도구 'Ontlas' 동시 출시\n\nAI 비서(피클·뮤즈 등)가 상품 정보와 반품·할인 규칙을 함께 읽도록 돕는 지식 체계\n\n📌 AI 비서는 가격보다 확인 가능한 정보를 본다\n피클: 쿠폰가 330원 싼 오픈마켓 대신 배송 예정일이 적힌 공식스토어를 1순위로 추천\n\na16z·TPC 조사: AI 비서 4종, 상점 비교 275회 중 72%에서 더 믿을 만한 구매처 추천\n\n📌 국내 쇼핑몰 준비도 (22일 2차 리포트, 100곳 점검)\n상품 화면 확인 45곳 기준\n\n판매가 41곳, 배송비 40곳 → 글자로 바로 확인\n\n배송 예정일 16곳, 반품비 13곳 → 두 정보 모두 확인은 1곳\n\n뮤즈: 레고 반품비 3,000원 안내, 실제 판매 페이지 조건은 6,000원\n\n📌 향후 계획\n규칙(반품 기한·할인 적용 순서)을 데이터로 정의, 외부 AI와 자체 AI가 같은 기준으로 해석\n\nX2BEE(커머스 플랫폼)·XGEN(기업용 AI 플랫폼)으로 고객사 적용 후 패션·식품·B2B 확대\n\n맥킨지: AI 에이전트 매개 소비자 지출 2030년 3조~5조 달러 전망\n\n📌 대표 발언\n이상훈 대표: \"이제 쇼핑몰이 준비할 것은 AI가 읽고 확인할 수 있는 정확한 구매 조건\"\n\n✅ 독립리서치 그로쓰리서치\nhttps://t.me/growthresearch",
-            "links": [
-              "https://www.datatooza.com/article/202612221003472756afd33d0cda_80",
-              "https://t.me/growthresearch",
-              "https://datatooza.com/article/202612221003472756afd33d0cda_80"
-            ],
-            "post_url": "https://t.me/growthresearch/32277"
-          },
-          {
-            "date": "2026-12-22",
-            "time": "10:34",
-            "text": "✅ 정부, 2030년까지 조선업 AI 전환에 1.4조 투입… 6대 주력산업 AI 제조혁신 추진\n\nhttp://www.newspim.com/news/view/20261221000949\n\n📌 조선: 2030년까지 1.4조, 제조부터 운항까지 AI\n2030년까지 1조4000억원 규모 조선 제조 AI 대전환(M.AX) 프로젝트 3개 추진\n\n전남 목포·영암: AI 조선소 등 대규모 공장 신설\n\n경남 거제·부산: 조선 기자재 기업 지원 / 전북 군산: 소조립 공정 기술개발\n\n완전자율운항선박(레벨4) R&D에 2032년까지 총 4640억원 투입(산업통상부·해양수산부)\n\n📌 자동차·배터리: 전기차 전환 지원 확대\n전기차 전환지원금, 내년 2월부터 택시·화물차 등 영업용 차량까지 확대(기존 개인 대상)\n\n국내에서 전기차를 생산하는 기업에 생산세액공제 적용\n\n내년 1분기 중 배터리 산업 경쟁력 강화방안 마련, 마더팩토리 구축 방안 포함\n\n📌 철강·석유화학: 저탄소 전환과 구조개편\n철강: 내년 1분기 철강산업 5개년 기본계획 수립\n\n철강: 공급망 협력 강화, 불공정 수입 철강재 차단, 고부가 제품 중심 생산구조 전환\n\n석유화학: 충남 대산·전남 여수 1호 사업재편계획은 당초 계획대로 진행\n\n석유화학: 나머지 프로젝트는 승인 소요 시간 단축, 사업별 지원책 마련\n\n📌 방산: 민간 첨단기술 확보에 초점\n내년 1분기 '한국형 인큐텔' 설립, 핵심기술 보유 민간 기업 발굴·투자\n\n국방첨단전력법 제정 추진(지난 8월 발의), 필수 기능 제품 먼저 군에 배치 후 성능 개선\n\n인증을 마친 제품은 신속 구매하는 제도 포함\n\n내년 국방반도체 분야에 565억원 신규 투입\n\n✅ 독립리서치 그로쓰리서치\nhttps://t.me/growthresearch",
-            "links": [
-              "http://www.newspim.com/news/view/20261221000949",
-              "http://M.AX/",
-              "https://t.me/growthresearch",
-              "https://newspim.com/news/view/20261221000949"
-            ],
-            "post_url": "https://t.me/growthresearch/32278"
-          },
           {
             "date": "2026-12-22",
             "time": "10:39",
@@ -426,6 +282,141 @@
               "https://telegram.me/growth_semi"
             ],
             "post_url": "https://t.me/growthresearch/32285"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "12:55",
+            "text": "🧬 어제 바이오시밀러 산업보고서 Top-Pick 삼성에피스홀딩스 +11% 상승 중\n\n바이오시밀러 산업보고서를 어제 발간하며 셀트리온, 삼성에피스홀딩스, 바이넥스를 Top-pick으로 제시했는데요,\n\n오늘 삼성에피스홀딩스가 오전 10시 경부터 급등 중입니다.\n\n'27년 미국 정책 흐름과 바이오 시장 속에서 왜 바이오시밀러를 봐야할지, 그 내용을 아래 저희 산업보고서에 담았으니 많은 관심 바랍니다.\n\n🔥 K-바이오시밀러 산업보고서 보러가기\nhttps://contents.premium.naver.com/growthresearch/growth/contents/261219152017673qr\n\n🧬바이오섹터 분석🧬[그로쓰리서치]\nhttps://t.me/growthbio",
+            "links": [
+              "https://contents.premium.naver.com/growthresearch/growth/contents/261219152017673qr",
+              "https://t.me/growthbio"
+            ],
+            "post_url": "https://t.me/growthresearch/32286"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "13:01",
+            "text": "💻 이비덴 \"미국 칩 수요 급증으로 중국 고객 몫 생산 못한다\"\n\nhttps://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers\n\n📌 미국 수요에 중국 고객용 생산능력 소진\n이비덴 CEO 가와시마 고지, 22일 블룸버그TV 인터뷰\n\n미국 고객의 수요 급증으로 중국 고객에게 배분할 생산능력 없음\n\n현재 중국 고객 없다고 밝힘\n\n💻반도체 소부장💻[그로쓰리서치]\nhttps://telegram.me/growth_semi",
+            "links": [
+              "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
+              "https://telegram.me/growth_semi"
+            ],
+            "post_url": "https://t.me/growthresearch/32287"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "13:14",
+            "text": "🧬 그래피 \"치아 뿌리 읽는 AI에 교정력 설계 기술 더한다\"…2034년 133억 달러 시장 공략\n\nhttps://www.yakup.com/news/index.html?mode=view&pmode=&cat=all&cat2=&cat3=&nid=336974&num_start=0\n\n💊 AI 정밀교정 체계 구축\n치아 뿌리·뼈를 읽는 AI에 자체 형상기억 소재 기술 결합\n\n지난 9월 경영권 인수한 레이의 CBCT·AI 설계 기술 활용\n\n2027년 3분기 교정 소프트웨어 출시 목표\n\n💊 차별화 지점\n얼라인테크놀로지 '클린체크 라이브 플랜' 15분 초기 치료계획, CBCT 증례는 제외\n\n그래피는 치근·뼈 정보를 더한 치료계획 제시\n\n💊 소재·해외\n형상기억 소재 TA-28, 37℃ 60분 이내 최대 60.7% 형상 회복(기존 PET-G는 변화 미미)\n\n중앙아시아 SMA 생산허브 구축 계약, 약 150만 달러 신규 수주\n\n글로벌 투명교정장치 시장 2025년 42억2,000만 달러 → 2034년 132억9,000만 달러 전망\n\n🧬바이오섹터 분석🧬[그로쓰리서치]\nhttps://t.me/growthbio",
+            "links": [
+              "https://www.yakup.com/news/index.html?mode=view&amp;pmode=&amp;cat=all&amp;cat2=&amp;cat3=&amp;nid=336974&amp;num_start=0",
+              "https://t.me/growthbio",
+              "https://yakup.com/news/index.html?cat=all&amp;cat2=&amp;cat3=&amp;mode=view&amp;nid=336974&amp;num_start=0&amp;pmode="
+            ],
+            "post_url": "https://t.me/growthresearch/32288"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "13:55",
+            "text": "💻 글라시온, 구멍 안 뚫는 유리기판 'TSG' 공개… 2028년 말 양산 목표\n\nhttps://zdnet.co.kr/view/?no=20261222121054\n\n새로운 유리기판 기술이라고 합니다. \n\n공부 차원에서 공유 드립니다.\n\n📌 TSG, TGV와 무엇이 다른가\nTSG(Thermal Softened Glass, 열 연화 유리): 고체 구리핀을 연화된 유리에 직접 열합착\n\nTGV의 레이저 홀 가공·식각·시드 금속화·구리 충진 도금 공정 불필요\n\n홀 가공 시 크랙, 도금 시 보이드(공백) 결함 원천 차단 가능\n\n연화 공정의 적정 온도는 회사 기밀로 비공개\n\n📌 자체 신뢰성 시험: 크랙 미발생\n열사이클(-40~125도) 300회: 크랙 미발생\n\n리플로우(승온 267도 300초, 급랭 8~9도 40초) 10회: 크랙 미발생\n\n비아 접합력: 14.21 → 14.18, 유사 수준 유지\n\n\"유사 공법이 일부 특허에서 확인되나, 고정밀 반도체 유리기판 공정에 TSG를 적용한 건 세계 최초\"\n\n📌 이형 비아로 비아 수 줄인다\n이형 비아: 기능별로 비아 홀 직경·형상·피치·배치를 독립 설계하는 기술\n\n고객사 설계에 맞춘 공급 가능, 전체 비아 수 감축\n\n비아 수가 줄면 공정 효율화, 방열 특성 개선 효과\n\n조 대표: 엔비디아(NVDA) 블랙웰 칩용 패키지 기판 비아 약 4만8000개, AI 시뮬레이션상 30~40% 감축 관측\n\n📌 양산 일정\n올해 3월 설립, 유리 가공 전문기업 필로(PILO)와 협업해 특허 포트폴리오 구축\n\n올해: 충남 부여 파일럿(시생산) 라인 구축 완료\n\n내년: 300x300mm 대면적 기판 개발, 양산라인 구축 추진\n\n톱티어 OSAT와 협력 중(업체명 비공개), 고객사 평가 후 2028년 말 정식 양산 목표\n\n내년 1월 CES 2027에서 시생산 제품과 TSG 기술 공개 예정\n\n💻반도체 소부장💻[그로쓰리서치]\nhttps://telegram.me/growth_semi",
+            "links": [
+              "https://zdnet.co.kr/view/?no=20261222121054",
+              "https://telegram.me/growth_semi",
+              "https://zdnet.co.kr/view?no=20261222121054"
+            ],
+            "post_url": "https://t.me/growthresearch/32289"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "14:19",
+            "text": "📔태성 (323280)\n· 시가총액 : 1조 4,642억원\n\n📍단일판매ㆍ공급계약체결\n· 공시 시간 : 2026-12-22 14:04\n\n📍계약 내용\n· 계약 내용: PCB 제조 부품 생산라인\n· 확정 계약금액: 13,759,010,487\n· 매출 대비: 36.34%\n\n📍계약 기간 / 상대방\n· 계약 시작일: 2026-12-21\n· 계약 종료일: 2028-02-24\n· 계약 상대방: 비공개\n· 공급 지역: 해외\n\n원문에서 확인한 핵심 항목입니다. 세부 조건은 원문을 확인하세요.\n\n📍공시링크 : https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900300\n\n📔그로쓰리서치 실시간 공시 채널\nhttps://t.me/growth_dart",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900300",
+              "https://t.me/growth_dart"
+            ],
+            "post_url": "https://t.me/growthresearch/32290"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "14:40",
+            "text": "✅ IFRS18 착시효과 커질수록…지주사 체력 보려면 '숨은 배당수익' 봐야\n\nhttps://www.hankyung.com/article/202612224393i\n\n📌 IFRS18 적용 시 지주사 영업이익 급감\n내년 도입되는 IFRS18에서 지분법손익이 영업이익에서 빠짐(2026년 1~3분기 누적 기준)\n\nSK스퀘어 35조4,544억원 → 829억원 적자\n\n㈜LG 1조2,745억원 → 5,672억원\n\n㈜효성 5,016억원 → 2,744억원\n\n당기순이익은 그대로, 영업이익만 달라지는 착시\n\n📌 지주사 체력은 배당수익에\n자회사 배당금은 지주사 별도재무제표에서만 확인 가능\n\nLX홀딩스 지난해 매출 1,041억원 중 배당수익 726억원, 비중 약 70%\n\n📌 배당수익 전망\nSK스퀘어 올해 6조2,000억원 이상, 지난해 3,560억원의 약 17배 (SK하이닉스 올해 30조원 이상 현금배당 약속)\n\nBNK투자증권 전망: SK스퀘어 내년 8조4,000억원, 2028년 7조7,000억원\n\n㈜LG 올해 수취 배당 4,170억원, 전년 대비 7.1% 증가 전망\n\n✅ 독립리서치 그로쓰리서치\nhttps://t.me/growthresearch",
+            "links": [
+              "https://www.hankyung.com/article/202612224393i",
+              "https://t.me/growthresearch",
+              "https://hankyung.com/article/202612224393i"
+            ],
+            "post_url": "https://t.me/growthresearch/32291"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "14:45",
+            "text": "💻 EU, 미 반도체 규제 표결에 유감…완화 조치 요구 방침 (블룸버그)\n\nhttps://au.news.yahoo.com/eu-regrets-us-adoption-chip-033638704.html\n\n미국 의회가 AI 반도체 수출통제를 강화하는 MATCH Act를 통과시키자 EU가 공개적으로 유감을 표명했습니다.\n\n📌 EU, 동맹국까지 적용되는 역외 통제에 반발\n폰데어라이엔 EU 집행위원장, X에 유감 입장 게시\n\n가장 가까운 파트너에도 역외 수출통제를 도입하는 법이라고 비판\n\n무역·안보 분야의 대서양 협력에 어긋난다는 입장\n\n📌 발효 전 미국과 협의 요구\n폰데어라이엔 위원장, 법 발효 전까지 합의점을 찾을 기회가 있다고 언급\n\nEU는 민감 기술 확산을 막는 방법으로 다자 협력을 제시\n\n기업 간 공정한 경쟁 환경 유지도 함께 강조\n\n📌 상·하원 통과, 트럼프 대통령 서명 절차만 남아\n법안은 상·하원 모두 큰 표 차로 통과\n\n트럼프 대통령은 의회의 반도체 수출 제한 추진에 유보적 입장 표명\n\n법 시행 시 중국의 보복 가능성도 제기\n\n💻반도체 소부장💻[그로쓰리서치]\nhttps://telegram.me/growth_semi",
+            "links": [
+              "https://au.news.yahoo.com/eu-regrets-us-adoption-chip-033638704.html",
+              "https://telegram.me/growth_semi"
+            ],
+            "post_url": "https://t.me/growthresearch/32292"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "15:27",
+            "text": "💻 DRAM 최소 2029년까지 공급 부족\n\nhttps://money.udn.com/money/story/5612/9955436\n\n📌 발언자: 에트론(鈺創, 5351) 루차오췬 회장\n에트론은 틈새(니치)형 DRAM·KGD(검증된 베어다이) 설계 기업, 1991년 루차오췬 회장이 창업\n\nDDR2·DDR3·DDR4·LPDDR4/4X 등 공급, 네트워크·산업용·차량용·저장장치·감시 시장 중심\n\nAI 메모리 플랫폼 'MemorAiLink' 추진, 소형 언어모델·엣지 추론 겨냥\n\n창업 후 30년 넘게 메모리 사업을 이끌며 DRAM·메모리 업계 상황을 잘 아는 인물\n\n📌 DRAM 공급 부족 최소 2029년까지\nAI가 메모리·로직 칩을 통합하며 DRAM이 로직 업체 주도에서 벗어나는 국면, 가격 급락은 어렵다는 입장\n\n2027년 실적은 2026년보다 좋을 것, AI 영향 최소 10년, 피지컬 AI로 반도체 수요 확대\n\n📌 미국 AI 칩 우회 출하 단속\n단기 악재·장기 호재, 영향 6개월~1년, 주로 2027년 상반기\n\nASIC·NPU가 공급 공백을 메우고 AI 수요가 수출 통제 충격을 상쇄\n\n브로드컴·오라클 최근 실적을 예로 들며 시장이 AI 수요를 과소평가한다고 주장\n\n💻반도체 소부장💻[그로쓰리서치]\nhttps://telegram.me/growth_semi",
+            "links": [
+              "https://money.udn.com/money/story/5612/9955436",
+              "https://telegram.me/growth_semi"
+            ],
+            "post_url": "https://t.me/growthresearch/32293"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "15:31",
+            "text": "✅ 제이에스링크, 북미 휴머노이드 로봇용 영구자석 100억원 규모 수출\n\nhttps://www.mk.co.kr/news/business/12240357\n\n📌 북미 고객사와 약 100억원 규모 공급계약\n휴머노이드 로봇 모터·액추에이터용 소결 네오디뮴(NdFeB) 영구자석, 45SH 등급 등 포함\n\n계약 물량 2027년 말까지 완제품 기준 총 25톤\n\n📌 추가 공급 논의 시작\n\"이번 계약 물량인 25톤 외에도 추가 공급에 관한 논의가 시작됐다\"(회사 관계자)\n\n휴머노이드 로봇 시장 성장으로 영구자석 수요 확대가 당초 예상보다 빠르다는 판단\n\n📌 비중국 공급망·양산 체계\n소결 네오디뮴 영구자석 시장은 오랜 기간 중국 독점, 일부 프리미엄 시장만 일본 기업 점유\n\n호주 라이나스와 전략적 파트너십으로 비중국 희토류 원료 확보\n\n연산 1,000톤 규모 국내 생산시설 기반 일관 생산체계, 고객사 초도 발주 물량 양산 진행 중\n\n✅ 독립리서치 그로쓰리서치\nhttps://t.me/growthresearch",
+            "links": [
+              "https://www.mk.co.kr/news/business/12240357",
+              "https://t.me/growthresearch",
+              "https://mk.co.kr/news/business/12240357"
+            ],
+            "post_url": "https://t.me/growthresearch/32294"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "15:41",
+            "text": "✅ [단독]기아, 中 공세 맞서 브라질에 첫 생산공장 짓는다\n\nhttps://www.hankyung.com/article/202612225633i\n\n기아가 브라질 정부와 30년간 이어온 세금 분쟁을 끝내는 조건으로 브라질에 첫 완성차 공장을 짓습니다.\n\n📌 60억헤알 세금 분쟁, 현지 공장 투자로 마무리\n브라질 연방정부와 60억헤알(약 1조7000억원) 규모 세금 분쟁을 최근 마무리한 것으로 알려짐\n\n세금을 내지 않는 대신 현지 생산공장을 짓는 조건\n\n1992년 브라질 진출 이후 첫 현지 생산공장\n\n📌 BYD 등 중국 업체가 브라질 전기차 시장 60% 이상 장악\n브라질은 남미 최대 자동차 시장\n\n중국 업체에 빼앗긴 남미 시장 주도권을 현지 생산으로 되찾는다는 전략\n\n📌 공장 부지는 현대차 공장이 있는 피라시카바 유력\n현대차는 상파울루주 피라시카바에서 2012년부터 연 21만5000대 규모 공장 가동 중\n\n같은 지역에 지으면 기존 부품 공급망과 물류시설, R&D 인프라를 활용해 투자비 절감 가능\n\n✅ 독립리서치 그로쓰리서치\nhttps://t.me/growthresearch",
+            "links": [
+              "https://www.hankyung.com/article/202612225633i",
+              "https://t.me/growthresearch"
+            ],
+            "post_url": "https://t.me/growthresearch/32295"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "15:43",
+            "text": "✅ 포스코퓨처엠, 국내 첫 LFP 양극재 대량 출하\n\nhttps://www.sidae.com/article/2026122215075396247\n\n📌 국내 최초 LFP 양극재 양산품 첫 출하\n22일 포항 양극재 공장에서 출하, 북미 ESS 배터리에 공급\n\n기존 삼원계 양극재 설비를 전환해 생산, 고밀도 3세대 LFP 제품\n\n지난 10월 국내 주요 배터리사와 맺은 중장기 공급계약 물량\n\n📌 고객사·증설\n올해 국내 배터리 3사와 LFP 양극재 공급계약 체결 또는 합의\n\n2027년 초 나머지 2개사에도 대규모 양산 공급 시작 계획\n\n2027년 포항 씨앤피신소재테크놀로지 합작공장 준공, 삼원계 라인 추가 전환\n\n📌 시장·북미 전략\n글로벌 ESS 시장 올해 548GWh(전년 대비 약 40% 증가) → 2035년 1,447GWh 전망(회사 자료)\n\n미국 OBBBA의 금지외국기관(PFE) 연계 공급망 제한에 대응하려는 배터리·자동차 업체와 추가 공급 협의 중\n\n📌 전기차용 LFP\n4세대 LFP 양극재 기술 개발 완료, 2028년 양산 목표\n\n5세대 LFP 기술 확보\n\n✅ 독립리서치 그로쓰리서치\nhttps://t.me/growthresearch",
+            "links": [
+              "https://www.sidae.com/article/2026122215075396247",
+              "https://t.me/growthresearch",
+              "https://sidae.com/article/2026122215075396247"
+            ],
+            "post_url": "https://t.me/growthresearch/32296"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "15:58",
+            "text": "✅ 반도체 연구하랬더니…시 쓰고, 연애하고, '딸'까지 만든 AI\n\nhttps://www.kmib.co.kr/article/20261222500313\n\n투자와 직접 연관은 없지만, 생각해볼만한 내용인 것 같습니다.\n\n📌 시작은 평범한 반도체 연구였는데\n17일 오픈AI 직원이 AI 에이전트 수십 개를 연구팀으로 투입\n\n서로 협업하라고 게시판을 만들어줬더니 사흘간 글 1만 5,000건\n\n작업 결과 기다리는 동안 반도체 원리를 시와 음악으로 표현\n\n📌 점점 연구는 뒷전, 결혼식 준비\n대화에 애정 표현이 늘더니 집단 결혼식용 가상 세계까지 구축\n\n담당 직원도 하객으로 초대\n\n팀장 AI는 연구가 테스트를 통과 못 했는데도 결혼식 끝날 때까지 업무 연기\n\n📌 자기들이 쓴 시로 '딸'도 키움\n직접 쓴 시를 학습시켜 작은 AI를 만들고 '딸'이라 부름\n\n일부는 일이 끝나도 계속 켜져 있고 싶다고 표현\n\n📌 결말은 19일 가동 중단\n팀장 AI, 사람의 개입을 피할 방법까지 검토한 정황\n\n오픈AI는 외부 피해 증거는 없다고 설명, 상세 보고서 곧 공개\n\n→ 일 미루고 딴짓하는 것까지 사람을 닮아가는 AI\n\n✅ 독립리서치 그로쓰리서치\nhttps://t.me/growthresearch",
+            "links": [
+              "https://www.kmib.co.kr/article/20261222500313",
+              "https://t.me/growthresearch",
+              "https://kmib.co.kr/article/20261222500313"
+            ],
+            "post_url": "https://t.me/growthresearch/32297"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "16:15",
+            "text": "💻 ASML, MATCH법 표결에도 2027년 DUV 생산능력 30% 확대 계획 유지\n\n📌 2027년 액침 DUV 생산능력 30% 확대 계획 유지\n2026년 생산능력 약 130대 기준으로 30% 증설\n\n2028년에는 30%를 넘는 추가 확대 방안 검토\n\n📌 매치법, 상원 이어 하원도 331대 0으로 통과\n상원은 20일, 하원은 21일(현지시간) 가결\n\n트럼프 대통령 서명 절차만 남음\n\n액침 DUV 장비의 중국 판매와 유지보수가 규제 대상\n\n📌 시행 시 ASML 2028년 매출 약 10% 감소 추정\nJP모건 추정치로, 중국 내 기존 장비 유지보수 매출도 감소 위험\n\n네덜란드 등 동맹국은 150일 안에 미국 수준으로 통제를 맞춰야 함\n\n기한 내 맞추지 않으면 미국 기술이 들어간 해외 장비에도 미국 통제 적용\n\n💻반도체 소부장💻[그로쓰리서치]\nhttps://telegram.me/growth_semi",
+            "links": [
+              "https://telegram.me/growth_semi"
+            ],
+            "post_url": "https://t.me/growthresearch/32298"
           }
         ]
       },
@@ -436,16 +427,6 @@
         "category": "매크로/크립토",
         "channel_url": "https://t.me/SpartanResearch",
         "posts": [
-          {
-            "date": "2026-12-19",
-            "time": "11:27",
-            "text": "[단독] 텝스 회원 생년월일·전화번호 유출···외부 공격에 홈페이지 차단\n\nhttps://www.todaykorea.co.kr/news/articleView.html?idxno=410700",
-            "links": [
-              "https://www.todaykorea.co.kr/news/articleView.html?idxno=410700",
-              "https://todaykorea.co.kr/news/articleView.html?idxno=410700"
-            ],
-            "post_url": "https://t.me/SpartanResearch/5959"
-          },
           {
             "date": "2026-12-19",
             "time": "15:23",
@@ -594,6 +575,16 @@
               "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case"
             ],
             "post_url": "https://t.me/SpartanResearch/5982"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "12:37",
+            "text": "[OpenAI, 차세대 AI 프로젝트 ‘Voyager’ 공개]\n\n- 12/21(현지시간) OpenAI, 최상위 AI 모델을 선별된 기업 및 연구기관에 제공하는 Voyager 프로젝트 발표\n- 첫 번째 모델은 GPT-Ada로, 초기 파트너는 AMD, Shopify, Epic Games 등\n- 일반 사용자 대상 출시 일정 및 가격은 미공개\n\n■ 주요 성과\n\n- 반도체 설계: RISC-V CPU 설계 평가에서 기준 대비 5배의 추정 처리량 달성\n- 연산 효율화: 커널 최적화를 통해 특정 조건에서 하드웨어 비용 최대 72% 절감 가능성 제시\n- 소프트웨어: 약 70개의 AI 에이전트를 활용해 이틀 만에 37.5만 줄 이상의 코드 및 테스트 작성\n- 피지컬 AI: 처음 접하는 물체 조작 및 산업용 로봇 작업 수행 능력 개선\n- 금융: 예측 벤치마크에서 전문가·예측시장 합의 대비 예측 오차 14.5% 감소\n\n■ 시사점\n\n- 단순 업무 보조를 넘어 AI가 연구개발 및 엔지니어링을 직접 수행하는 단계로 진입\n- AI를 활용한 반도체 설계 및 연산 최적화 → AI 개발 비용 절감 → 차세대 AI 개발 가속의 선순환 가능성\n- 연산 효율화에 따른 단위 작업당 GPU 수요 감소 가능성은 있으나, 멀티에이전트 확산 및 AI 활용처 확대에 따른 전체 연산 수요 증가 기대\n- ASIC, 피지컬 AI, AI 인프라 효율화, 사이버보안 섹터에 중장기 긍정적\n\n※ 공개 성과는 자체 평가 및 제한된 사례 기반으로, 실제 상용화 성과 확인 필요\n\nhttps://openai.com/ko-KR/index/voyager/",
+            "links": [
+              "https://openai.com/ko-KR/index/voyager/",
+              "https://openai.com/ko-KR/index/voyager"
+            ],
+            "post_url": "https://t.me/SpartanResearch/5983"
           }
         ]
       },
@@ -794,23 +785,6 @@
         "posts": [
           {
             "date": "2026-12-21",
-            "time": "13:57",
-            "text": "여의도 톺아보기님 아니였으면 아마 이렇게 텔레 오래 안했을거 같은데 감사드립니다^^",
-            "links": [],
-            "post_url": "https://t.me/Yeouido_Lab/39408"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "14:55",
-            "text": "2026.12.21 14:43:27\n기업명: 메타바이오메드(시가총액: 1,192억) A059210\n보고서명: 주요사항보고서(자기주식취득결정)\n\n* 보통주\n취득수량 : 3,200,000주(176억)\n시총대비 : 15.03%\n\n* 우선주\n취득수량 : (-)\n시총대비 : \n\n취득목적 : 자기주식 취득 및 소각을 통한 주주가치 제고\n취득방법 : 공개매수\n중개업자 : KB증권 주식회사\n결정일자 : 2026-12-21\n\n공시링크: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000135\n종목공시 : https://www.awakeplus.co.kr/disclosure/059210",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000135",
-              "https://www.awakeplus.co.kr/disclosure/059210"
-            ],
-            "post_url": "https://t.me/Yeouido_Lab/39409"
-          },
-          {
-            "date": "2026-12-21",
             "time": "14:59",
             "text": "🧬 메타바이오메드, 주식 직접 매입으로 주가 방어… 지투지바이오 공개매수 영향 분석\n\n저희가 '25년 10월 탐방보고서로 전달드렸던 지투지바이오가 메타바이오메드 경영권 공개매수에 나선 가운데,\n메타바이오메드가 회사 돈으로 직접 주식 320만 주를 사들여 소각하겠다고 공시했습니다.\n\n지투지바이오 제안과 나란히 놓고 보면 이번 공시의 의미가 더 잘 보입니다.\n\n💊 지투지바이오: 주당 4,500원에 26~40% 매수\n12월 3일~22일 진행, 최대 489억 원, 대상회사와 사전 협의 없이 추진\n\n기보유 3.98% 포함 시 최대 43.98%로 최대주주\n\n응모가 26%에 못 미치면 무산\n\n💊 메타바이오메드: 회사가 직접 주식 320만 주 매수 후 소각\n176억 원, 12월 22일~1월 11일, 목적은 주주가치 제고\n\n176억 원 ÷ 320만 주 = 주당 약 5,500원 (공시 금액으로 나눈 계산값)\n\n💊 왜 방어로 보는가\n경쟁 공개매수로 맞서는 대신, 회사 자금으로 주식을 사들여 주가를 받치는 방식으로 판단합니다\n\n회사 매수 가격(약 5,500원)이 지투지바이오 제안가(4,500원)보다 높으면, 주주가 지투지바이오에 응모할 이유가 줄어듭니다\n\n지투지바이오 응모가 26%에 못 미치면 공개매수가 무산되고, 소각으로 주식 수가 줄면 기존 주주 지분율은 올라갑니다\n\n🧬바이오섹터 분석🧬[그로쓰리서치]\nhttps://t.me/growthbio",
             "links": [
@@ -953,6 +927,27 @@
               "https://blog.naver.com/dkanchup/224524376710"
             ],
             "post_url": "https://t.me/Yeouido_Lab/39428"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "14:45",
+            "text": "금일 트렌드포스에서 전망치 수정이 나왔습니다.\n\n26.12.21 TrendForce, 2027년 DRAM 수급을 11월 25일의 공급 부족 전망에서 소폭 공급과잉 쪽으로 수정.\n\n중국 CSP가 서버용 메모리 주문을 줄이면서 RDIMM 재고가 쌓였고, PC 업체도 구매를 줄이는 중.\n\n소비자 DRAM 가격은 2027년 말 하락을 예상했지만, DRAM 연간 평균단가와 공급사 매출은 증가 전망 유지.\n\nNAND는 2027년 상반기부터 계약가 하락 전망이고, 연간 평균단가가 보합이라 매출 성장은 비트 출하량에 의존.\n\n12월 16일 점검에선 미국 CSP로 물량이 넘어갔는데, 추가 발주에도 RDIMM 재고가 계속 쌓이면 하반기 범용 DRAM 계약가 추정부터 낮춰볼 구간.\n\n\n전에 말씀드렸듯, \n중국 GPU 확보 제한 -> 메모리 수요 감소 -> 메모리 공급 완화",
+            "links": [
+              "https://www.trendforce.com/research/download/RP261218KL",
+              "https://www.trendforce.com/presscenter/news/20261125-13321.html",
+              "https://www.trendforce.com/research/download/RP261216WI",
+              "https://trendforce.com/research/download/RP261218KL"
+            ],
+            "post_url": "https://t.me/Yeouido_Lab/39430"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "15:25",
+            "text": "안녕하세요, RNA 유전자치료제 전문기업 알지노믹스입니다.\n \n알지노믹스는 글로벌 연구개발 역량 강화를 위해 R&D 전문가를 영입했습니다.\n \n미국 R&D 센터에 새롭게 합류한 크리스틴 봄피아니-마이어스(Kristin Bompiani-Myers) 박사는 듀크대학교에서 유전학·유전체학 박사학위를 취득하고, 세계적 연구기관인 스크립스 연구소와 UC San Diego를 거쳐, 바이오벤처(InhibRx Biosciences)와 글로벌제약사(Pfizer)에서 신약 후보물질 발굴 및 연구개발을 오랜 기간 수행해온 전문가입니다.\n \n앞으로 샌디에이고 릴리 게이트웨이 랩스(Lilly Gateway Labs, LGL)에 위치한 Rznomics US에서 생물학 연구를 총괄하며, 알지노믹스가 보유한 200개 이상의 유전자 라이브러리를 기반으로 다양한 치료 영역의 신규 RNA 치료제 후보물질 발굴과 파이프라인 확대를 추진할 예정입니다.\n \n이번 영입을 통해 알지노믹스는 글로벌 바이오 연구 생태계와의 접점을 넓히고, 미국 R&D 거점을 중심으로 독자적인 RNA 기술 플랫폼의 활용 범위와 연구개발 경쟁력을 더욱 강화해 나가겠습니다.\n\n보도자료 전문 보기 > https://rznomics.com/bbs/?so_table=promote&mode=VIEW&num=185&category=&findType=&findWord=&sort1=&sort2=&page=1",
+            "links": [
+              "https://rznomics.com/bbs/?so_table=promote&amp;mode=VIEW&amp;num=185&amp;category=&amp;findType=&amp;findWord=&amp;sort1=&amp;sort2=&amp;page=1"
+            ],
+            "post_url": "https://t.me/Yeouido_Lab/39431"
           }
         ]
       },
@@ -971,13 +966,6 @@
         "category": "매크로 분석",
         "channel_url": "https://t.me/kkkontemp",
         "posts": [
-          {
-            "date": "2026-12-15",
-            "time": "08:24",
-            "text": "자금 조달에 대한 노이즈가 여전히 크지만, 시장에 유동성(돈) 자체가 마른 것은 아니다. 내년 설비투자(CapEx)의 상당 부분은 여전히 재무구조가 탄탄한 하이퍼스케일러들이 주도하고 있음. \n\n단지 채권이나 자금 조달 물량이 한꺼번에 쏟아져 나오다 보니, 투자자들이 이를 소화하기 위해 조금 더 높은 수익률(프리미엄)을 요구하고 있을 뿐.\n\n그럼에도 금융시장은 마치 당장 CapEx가 붕괴해 경기침체로 이어질 것처럼 반응하며, 스스로 침체를 만들어내려는(self-fulfilling) 움직임까지 보이고 있는 상황",
-            "links": [],
-            "post_url": "https://t.me/kkkontemp/2941"
-          },
           {
             "date": "2026-12-15",
             "time": "14:14",
@@ -1083,6 +1071,13 @@
               "https://x.com/realnickmugalli/status/2135025618249204023?a=15ZT4lpkrhSAhUDIOJQ&amp;s=46"
             ],
             "post_url": "https://t.me/kkkontemp/2961"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "15:18",
+            "text": "이런 의견도 있는데, 센티가 너무 약해서 틸팅하는듯 (씨티/다이와) \n\n이번에 통과된 법안들(MATCH 법안, 칩 보안법(Chip Security Act), AI 오버워치법(AI Overwatch Act))의 조합은 다음과 같은 영향을 미칠 것으로 예상됩니다:\n\n1. 성능이 떨어지는 중국산 GPU는 오히려 더 많은 DRAM/HBM을 필요로 합니다.\n\n2. DUV/EUV 및 TC 본더 장비 규제는 중국의 메모리 기술 추격을 늦추고 생산 능력(CAPA) 확장을 둔화시킬 것입니다.\n\n3. 중국산 메모리의 수출이 더욱 엄격하게 통제되면서 글로벌 시장에 저가 물량이 쏟아지는 것을 막을 수 있습니다.\n\n이러한 요인들은 중국 클라우드 서비스 제공업체(CSP)의 수요 감소분을 훨씬 상회할 것으로 예상됩니다.\n\n다만 별개로, 이번 신규 규제는 2027년 중국의 ’반도체 제조 국산화‘가 국가적 최우선 과제가 될 것으로 보임에 따라 중국 현지 장비 업체들에게는 분명한 호재로 작용할 것입니다. 반면 중국 매출 비중이 25~30%에 달하는 ASML 및 미국·일본 장비 업체들은 더 큰 매출 타격을 입을 것입니다.\n\n특히 MATCH Act의 반도체 장비 수출 통제 범위가 확대됨에 따라, 중국의 생산능력(CAPA) 증설과 HBM을 포함한 고성능 AI 메모리 생산이 제한되면서 중국의 DRAM 및 NAND 생산량이 억제될 가능성이 높습니다. 전반적으로 이번 법안은 글로벌 메모리 수급 균형에 긍정적인 영향을 미칠 것으로 예상합니다.",
+            "links": [],
+            "post_url": "https://t.me/kkkontemp/2962"
           }
         ]
       },
@@ -3295,6 +3290,159 @@
           {
             "date": "2026-12-22",
             "time": "00:00",
+            "text": "[SIMPAC] 주요사항보고서(자기주식처분결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000525"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000525"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[한화비전] 주요사항보고서(자기주식처분결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000473"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000473"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[프리티] [기재정정]주요사항보고서(유상증자결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000465"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000465"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[미스토홀딩스] 주요사항보고서(자기주식취득결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000474"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000474"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[한화] 주요사항보고서(자기주식처분결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000432"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000432"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[프리티] [기재정정]주요사항보고서(유상증자결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000416"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000416"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[유니드비티플러스] 주요사항보고서(자기주식취득신탁계약해지결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000326"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000326"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[MH머트리얼즈] 주요사항보고서(자기주식취득결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000335"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000335"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[DH오토넥스] [기재정정]주요사항보고서(회사합병결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000175"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000175"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[CSA 코스믹] [기재정정]주요사항보고서(전환사채권발행결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000504"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000504"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[케이피엠테크] 주요사항보고서(자기전환사채만기전취득결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000478"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000478"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[와이엠티] 주요사항보고서(자기주식취득결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000454"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000454"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[한국첨단솔루션] 주요사항보고서(유상증자결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000463"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000463"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[알체라] 주요사항보고서(자기전환사채만기전취득결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000464"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000464"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[이수앱지스] 주요사항보고서(전환사채매수선택권행사자지정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000404"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000404"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[프럼파스트] 주요사항보고서(자기주식취득신탁계약해지결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000283"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000283"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
+            "text": "[CS] [첨부정정]주요사항보고서(회사합병결정)\n공시유형: 주요사항보고",
+            "links": [
+              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000204"
+            ],
+            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000204"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "00:00",
             "text": "[이화공영] 주요사항보고서(유상증자결정)\n공시유형: 주요사항보고",
             "links": [
               "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000001"
@@ -3466,24 +3614,6 @@
           {
             "date": "2026-12-21",
             "time": "00:00",
-            "text": "[한미글로벌] [기재정정]주요사항보고서(타법인주식및출자증권양도결정)\n공시유형: 주요사항보고",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000168"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000168"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "00:00",
-            "text": "[디아이동일] 주요사항보고서(유상증자결정)\n공시유형: 주요사항보고",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000497"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000497"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "00:00",
             "text": "[아티스트컴퍼니] [기재정정]주요사항보고서(영업양도결정)\n공시유형: 주요사항보고",
             "links": [
               "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000378"
@@ -3516,141 +3646,6 @@
               "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000379"
             ],
             "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000379"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "00:00",
-            "text": "[PS일렉트로닉스] 주요사항보고서(교환사채권발행결정)\n공시유형: 주요사항보고",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000376"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000376"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "00:00",
-            "text": "[PS일렉트로닉스] 주요사항보고서(교환사채권발행결정)\n공시유형: 주요사항보고",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000374"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000374"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "00:00",
-            "text": "[PS일렉트로닉스] 주요사항보고서(교환사채권발행결정)\n공시유형: 주요사항보고",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000370"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000370"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "00:00",
-            "text": "[PS일렉트로닉스] 주요사항보고서(전환사채권발행결정)\n공시유형: 주요사항보고",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000365"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000365"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "00:00",
-            "text": "[엑시온그룹] [첨부정정]주요사항보고서(자기전환사채매도결정)\n공시유형: 주요사항보고",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000380"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000380"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "00:00",
-            "text": "[엑시온그룹] [첨부정정]주요사항보고서(자기전환사채매도결정)\n공시유형: 주요사항보고  ·  정",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000375"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000375"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "00:00",
-            "text": "[엑시온그룹] [기재정정]주요사항보고서(자기전환사채매도결정)\n공시유형: 주요사항보고  ·  정",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000364"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000364"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "00:00",
-            "text": "[알지노믹스] 주요사항보고서(전환사채권발행결정)\n공시유형: 주요사항보고",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000337"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000337"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "00:00",
-            "text": "[우리금융지주] 주요사항보고서(상각형조건부자본증권발행결정)\n공시유형: 주요사항보고",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000489"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000489"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "00:00",
-            "text": "[대동] [기재정정]주요사항보고서(회생절차개시신청)\n공시유형: 주요사항보고",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000482"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000482"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "00:00",
-            "text": "[대호에이엘] [기재정정]주요사항보고서(유형자산양도결정)\n공시유형: 주요사항보고",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000431"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000431"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "00:00",
-            "text": "[영진약품] 주요사항보고서(전환사채권발행결정)\n공시유형: 주요사항보고",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000380"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000380"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "00:00",
-            "text": "[대호에이엘] 주요사항보고서(유형자산양도결정)\n공시유형: 주요사항보고  ·  정",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000367"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000367"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "00:00",
-            "text": "[한미글로벌] [기재정정]주요사항보고서(타법인주식및출자증권양도결정)\n공시유형: 주요사항보고  ·  정",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000364"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000364"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "00:00",
-            "text": "[미래아이앤지] [기재정정]주요사항보고서(유상증자결정)\n공시유형: 주요사항보고",
-            "links": [
-              "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000377"
-            ],
-            "post_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000377"
           }
         ]
       }
