@@ -1,6 +1,6 @@
 {
   "2026-12-25": {
-    "fetched_at": "2026-12-25T16:30:06+09:00",
+    "fetched_at": "2026-12-26T01:22:01+09:00",
     "sources": [
       {
         "type": "telegram",
@@ -239,28 +239,6 @@
         "posts": [
           {
             "date": "2026-12-24",
-            "time": "15:06",
-            "text": "💻 삼성에스디에스 30만원 넘어…구미 AI센터 60MW로 시작\n\nhttps://www.job-post.co.kr/news/articleView.html?idxno=247732\n\n📌 24일 오후 1시51분 기준 3.62% 오른 30만500원\n전 거래일 대비 1만500원 상승\n\n장중 28만3,500~30만5,000원\n\n거래대금 1,483억원\n\n📌 구미 AI 전용 데이터센터 11월 착공, 2028년 말 준공 목표\n경북 구미 공단동, 부지 약 1만4,000평\n\n초기 전력 용량 60MW, 수요에 맞춰 최대 120MW까지 단계 확장 설계\n\n📌 수냉·공냉 혼용 냉각, GPU 운영과 코로케이션 병행\n고성능 GPU 서버용 수냉·공냉 혼용 냉각 설비\n\n주요 전력 설비 이중화와 비상 전원 포함\n\n자체 GPU 운영 사업과 고객 장비 설치형 코로케이션 사업 제시\n\n💻반도체 소부장💻[그로쓰리서치]\nhttps://telegram.me/growth_semi",
-            "links": [
-              "https://www.job-post.co.kr/news/articleView.html?idxno=247732",
-              "https://telegram.me/growth_semi",
-              "https://job-post.co.kr/news/articleView.html?idxno=247732"
-            ],
-            "post_url": "https://t.me/growthresearch/32389"
-          },
-          {
-            "date": "2026-12-24",
-            "time": "15:52",
-            "text": "💻 DB하이텍, 압구정 데이터센터에 1600억 펀드 출자…주거지역 반발 변수\n\nhttps://www.newspim.com/news/view/20261224000699\n\nDB하이텍이 서울 강남구 신사동 엣지 AI 데이터센터 개발을 위해 신탁형 사모펀드에 1600억원을 출자합니다.\n\n부지 매입은 이달 30일 끝날 예정이지만 건축 인허가는 아직 나지 않았습니다.\n\n📌 1600억원 출자로 부동산 펀드 실질 지분 약 94% 확보\nDB저축은행 부동산을 직접 매입하려던 계획을 16일 간접투자로 변경\n\n펀드를 통해 실질 지분 약 94%와 사실상의 지배력 확보 예정\n\n매입 대상은 신사동 639-2번지 등 4개 필지, 대지면적 2248㎡(약 680평)\n\n📌 AI 추론용 도심 데이터센터, 2000V급 전력반도체 실증 계획\n학습을 마친 모델로 AI 서비스를 제공하는 추론 중심 시설\n\n통신 지연을 줄이기 위해 수요처와 가까운 도심에 구축\n\n개발 중인 2000V급 이상 초고전압 전력반도체를 적용해 실증할 계획\n\n📌 제3종 일반주거지역 부지, 서울시 조례 개정안의 제한 대상\n현행 조례는 제2종·제3종 일반주거지역 내 데이터센터를 제한하지 않음\n\n10월 15일 제한 범위를 제2종·제3종까지 넓히는 개정안 발의, 시행 여부는 미확정\n\n부지 맞은편에 압구정4구역 재건축 단지가 있어 주민 반발 가능성도 제기\n\n📌 강남구청 인허가 심사 중, 부지 매입은 30일 완료 예정\n인허가 신청은 접수된 상태로 아직 허가 전\n\n펀드를 통한 토지·건물 매입 완료 예정일은 12월 30일\n\n💻반도체 소부장💻[그로쓰리서치]\nhttps://telegram.me/growth_semi",
-            "links": [
-              "https://www.newspim.com/news/view/20261224000699",
-              "https://telegram.me/growth_semi",
-              "https://newspim.com/news/view/20261224000699"
-            ],
-            "post_url": "https://t.me/growthresearch/32390"
-          },
-          {
-            "date": "2026-12-24",
             "time": "16:01",
             "text": "🎬 [이브의 장마감 LIVE] 현대차, LG전자 로봇 대전 시작! 산타 강림, 피지컬AI\n\nhttps://www.youtube.com/live/EhHgi0qXUNE?si=laYOC5X9JIMqU0j4\n\n크리스마스 이브, 오늘도 장마감 라이브를 진행합니다.\n\n산타의 행방을 여러분과 함께 찾아보도록 하겠습니다!\n\n4시 10분에 뵙겠습니다!\n\n✅ 독립리서치 그로쓰리서치\nhttps://t.me/growthresearch",
             "links": [
@@ -435,6 +413,26 @@
               "https://naver.me/xcgLCFdP"
             ],
             "post_url": "https://t.me/growthresearch/32411"
+          },
+          {
+            "date": "2026-12-25",
+            "time": "17:11",
+            "text": "✅ 이란 \"호르무즈 인근서 유조선 2척 기뢰 충돌 후 화재\" 발표\n\nhttps://en.yenisafak.com/world/iran-says-2-more-tankers-caught-fire-after-striking-mines-3727140\n\n이란군이 호르무즈 해협 동쪽에서 유조선 2척이 기뢰에 부딪혀 불이 났다고 추가로 발표했습니다.\n\n📌 이틀간 기뢰 충돌로 불이 난 선박 12척\n이란 해군, 같은 해역에서 기뢰 충돌 후 화재가 난 선박이 이틀 만에 12척에 달했다고 발표\n\n이란군이 이번에 추가로 밝힌 선박은 유조선 2척\n\n사고 해역은 호르무즈 해협 동쪽\n\n✅ 독립리서치 그로쓰리서치\nhttps://t.me/growthresearch",
+            "links": [
+              "https://en.yenisafak.com/world/iran-says-2-more-tankers-caught-fire-after-striking-mines-3727140",
+              "https://t.me/growthresearch"
+            ],
+            "post_url": "https://t.me/growthresearch/32412"
+          },
+          {
+            "date": "2026-12-25",
+            "time": "18:56",
+            "text": "✅ [탐방노트] 진성티이씨, 내년 매출 6천억 도전...캐터필러 수요 증가와 태국 증산에 주목\n\n📌 캐터필러 핵심 협력사 지위 | 굴착기 하부주행체 부품 글로벌 1위, 캐터필러 매출 비중 10년 새 30% 수준에서 약 73%로 확대\n\n📌 고객 요청으로 세운 태국 공장 | 양산 확대로 2027년 매출 6,000억원대 초반 전망, 최대 3,000억원 규모 생산능력 목표\n\n📌 원가를 단가에 넘기는 계약 구조 | 반기별 환율·철강재·운임을 단가에 반영, 내년 1월 단가 인상 협상으로 수익성 개선 기대\n\n🔥 노트 전문 보기\nhttps://contents.premium.naver.com/growthresearch/growth/contents/261222084848021cn\n\n✅ 독립리서치 그로쓰리서치\nhttps://t.me/growthresearch",
+            "links": [
+              "https://contents.premium.naver.com/growthresearch/growth/contents/261222084848021cn",
+              "https://t.me/growthresearch"
+            ],
+            "post_url": "https://t.me/growthresearch/32413"
           }
         ]
       },
@@ -445,20 +443,6 @@
         "category": "매크로/크립토",
         "channel_url": "https://t.me/SpartanResearch",
         "posts": [
-          {
-            "date": "2026-12-20",
-            "time": "20:22",
-            "text": "우주의 기운이 몰리는 코스닥 잘 봐야한다",
-            "links": [],
-            "post_url": "https://t.me/SpartanResearch/5975"
-          },
-          {
-            "date": "2026-12-20",
-            "time": "20:24",
-            "text": "국내에서 보안, 로봇, 우주데센 미장에서 SOXX 조금 (국내 반도체 자사주 매입에서 자유로운 테크 롱)",
-            "links": [],
-            "post_url": "https://t.me/SpartanResearch/5976"
-          },
           {
             "date": "2026-12-20",
             "time": "20:26",
@@ -616,6 +600,22 @@
               "https://thehindubusinessline.com/money-and-banking/bank-of-india-suspends-digital-banking-services-amid-cyberattack-attempts/article71855432.ece/amp"
             ],
             "post_url": "https://t.me/SpartanResearch/5994"
+          },
+          {
+            "date": "2026-12-25",
+            "time": "20:58",
+            "text": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"\n\nhttps://www.hankyung.com/article/2026122521617",
+            "links": [
+              "https://www.hankyung.com/article/2026122521617"
+            ],
+            "post_url": "https://t.me/SpartanResearch/5996"
+          },
+          {
+            "date": "2026-12-25",
+            "time": "23:25",
+            "text": "[속보] 코인베이스 보유 자산 8,000만 달러 해킹에 의해 탈취",
+            "links": [],
+            "post_url": "https://t.me/SpartanResearch/5997"
           }
         ]
       },
@@ -817,15 +817,6 @@
         "posts": [
           {
             "date": "2026-12-23",
-            "time": "07:59",
-            "text": "S&P, 엔비디아 신용등급 ’AA-‘로 강등…”안보위험 식별력 의문“(종합)\nhttps://n.news.naver.com/article/001/0016515348?sid=104",
-            "links": [
-              "https://n.news.naver.com/article/001/0016515348?sid=104"
-            ],
-            "post_url": "https://t.me/Yeouido_Lab/39435"
-          },
-          {
-            "date": "2026-12-23",
             "time": "08:01",
             "text": "”인텔, 中서 대규모 AI 칩 구매 약정 확보“…엔비디아 공백 공략하나\nhttps://n.news.naver.com/article/293/0000095264?sid=101",
             "links": [
@@ -988,6 +979,15 @@
               "https://t.me/TNBfolio"
             ],
             "post_url": "https://t.me/Yeouido_Lab/39454"
+          },
+          {
+            "date": "2026-12-25",
+            "time": "19:00",
+            "text": "[단독] 삼성전기, 부산 MLCC 라인에 8000억 투입\n\n기사 내용\n- 삼성전기가 8,000억원을 들여 부산사업장 유휴 공장을 MLCC 신규 라인으로 개조할 계획이라고 25일 전해짐. 내년 1분기 착공, 2028년 양산이 목표.\n- 투자액은 컴포넌트사업부의 지난해 연간 시설투자액 7,219억원보다 많음. 새 라인에서는 AI 서버 · 자동차용 고용량 MLCC를 만들 예정.\n- AI 서버에 일반 서버의 10배가 넘는 MLCC가 들어가면서 공급 부족이 심해짐. 업계에서는 3개월 안팎이던 납기가 9개월 이상으로 늘었다고 전함.\n- 회사는 10월 실적발표회에서 내년 MLCC 매출의 절반 이상이 장기공급계약에서 나올 것으로 예상. 무라타도 2030년까지 1조엔을 투자할 계획.\n\n투자 포인트\n- 이번 투자로 삼성전기의 MLCC 이익이 2028년부터 커질 것으로 보임. 고사양 MLCC는 2028년에도 20% 부족할 것이라는 추정이 있어 새 라인을 채울 수요는 충분할 전망. 투자액은 9월 말 보유 현금 4조 1,137억원의 5분의 1 수준이라 자금 부담도 작음.\n- 내년 실적에는 새 라인보다 판가 인상이 먼저 잡힐 전망. 선두 업체들의 가동률이 3분기에 이미 95% 안팎이라 가격을 올리기 유리함. 직납 가격 인상분은 내년 1분기 실적부터 본격 반영될 것으로 추정.\n- 무라타까지 증설에 나섰어도 2028년까지 공급 과잉이 올 가능성은 낮음. AI용 MLCC를 만드는 데는 범용보다 생산능력이 훨씬 많이 들어감. 업계 설비가 연 13.5% 늘어도 이 차이를 반영한 실제 생산능력은 연 3.8% 증가에 그칠 것으로 추정.\n\n원문 (한국경제)",
+            "links": [
+              "https://www.hankyung.com/article/2026122523891"
+            ],
+            "post_url": "https://t.me/Yeouido_Lab/39455"
           }
         ]
       },
